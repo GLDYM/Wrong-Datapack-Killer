@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.polaris_light.wrongdatapackkiller.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SimpleJsonResourceReloadListenerMixin",
+    "RecipeManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8"
+}
